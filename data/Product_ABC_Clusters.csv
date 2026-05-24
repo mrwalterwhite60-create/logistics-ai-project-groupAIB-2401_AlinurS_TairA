@@ -1,0 +1,119 @@
+Product_Name,Category,Total_Revenue,Total_Quantity,Total_Orders,Avg_Price,Total_Profit,Profit_Margin,ABC_Class,Cluster,Cluster_Label,Reorder_Point,Safety_Stock,Stock_Status
+Field & Stream Sportsman 16 Gun Fire Safe,Fishing,6929653.690575,17325,15164,399.980011,756220.767189502,10.91,A,1,🔴 Premium High-Value,68.0,9.0,🟢 Healthy
+Perfect Fitness Perfect Rip Deck,Cleats,4421143.14353786,73698,20359,59.990001680000006,493828.299782181,11.17,A,1,🔴 Premium High-Value,292.0,39.0,🟢 Healthy
+Diamondback Women's Serene Classic Comfort Bi,Camping & Hiking,4118425.571019,13729,12299,299.980011,427455.568105731,10.38,A,1,🔴 Premium High-Value,54.0,7.0,🟢 Healthy
+Nike Men's Free 5.0+ Running Shoe,Cardio Equipment,3667633.19662996,36680,11092,99.98999786,379915.818503431,10.36,A,1,🔴 Premium High-Value,147.0,21.0,🟢 Healthy
+Nike Men's Dri-FIT Victory Golf Polo,Women's Apparel,3147800.0,62956,17869,50.0,350421.02956735,11.13,A,1,🔴 Premium High-Value,250.0,34.0,🟢 Healthy
+Pelican Sunstream 100 Kayak,Water Sports,3099845.08525,15500,13727,199.9900055,324076.370020296,10.45,A,1,🔴 Premium High-Value,61.0,8.0,🟢 Healthy
+Nike Men's CJ Elite 2 TD Football Cleat,Men's Footwear,2891757.6623529997,22246,18783,129.9900055,311902.820213578,10.79,A,1,🔴 Premium High-Value,88.0,12.0,🟢 Healthy
+O'Brien Men's Neoprene Life Vest,Indoor/Outdoor Games,2888993.9135055,57803,16623,49.97999954,318451.430554194,11.02,B,1,🔴 Premium High-Value,230.0,32.0,🟢 Healthy
+Under Armour Girls' Toddler Spine Surge Runni,Shop By Sport,1269082.67110818,31735,9825,39.99000168,126278.510298901,9.95,B,1,🔴 Premium High-Value,127.0,18.0,🟢 Healthy
+Dell Laptop,Computers,663000.0,442,442,1500.0,69656.81017112,10.51,B,0,🟡 Standard Mid-Range,45.0,19.0,🟢 Healthy
+Web Camera,Cameras ,267607.685032,592,592,452.0400085,30289.799945644998,11.32,B,0,🟡 Standard Mid-Range,76.0,41.0,🟢 Healthy
+Lawn mower,Garden,257768.72827639998,484,484,532.5800171,33443.010106141,12.97,B,0,🟡 Standard Mid-Range,49.0,21.0,🟢 Healthy
+Children's heaters,Children's Clothing,232829.20397719997,652,652,357.1000061,27178.099596873,11.67,B,0,🟡 Standard Mid-Range,67.0,29.0,🟢 Healthy
+Porcelain crafts,Crafts,223356.325324,484,484,461.480011,25531.17006045,11.43,B,0,🟡 Standard Mid-Range,30.0,2.0,🟢 Healthy
+Summer dresses,Women's Clothing,140283.00474499998,650,650,215.8200073,19102.849930084,13.62,B,0,🟡 Standard Mid-Range,46.0,8.0,🟢 Healthy
+Smart watch ,Sporting Goods,117006.75,357,357,327.75,12518.610118848,10.7,B,0,🟡 Standard Mid-Range,26.0,5.0,🟢 Healthy
+Rock music,Music,113122.09735260002,434,434,260.6499939,14436.31992285,12.76,B,0,🟡 Standard Mid-Range,36.0,11.0,🟢 Healthy
+Industrial consumer electronics,Consumer Electronics,108991.2821119,431,431,252.8800049,13223.399925575,12.13,B,0,🟡 Standard Mid-Range,27.0,10.0,🟢 Healthy
+First aid kit,Health and Beauty,106080.483077,362,362,293.0400085,9493.629974264,8.95,B,0,🟡 Standard Mid-Range,29.0,8.0,🟢 Healthy
+DVDs ,DVDs,79395.5423667,483,483,164.3800049,6655.430088233999,8.38,B,0,🟡 Standard Mid-Range,38.0,19.0,🟢 Healthy
+adidas Youth Germany Black/Red Away Match Soc,Girls' Apparel,67830.0,969,313,70.0,8129.399983306,11.98,B,0,🟡 Standard Mid-Range,5.0,1.0,🟢 Healthy
+LIJA Women's Eyelet Sleeveless Golf Polo,Golf Shoes,61490.0,946,309,65.0,6752.330081825,10.98,B,0,🟡 Standard Mid-Range,5.0,1.0,🟢 Healthy
+adidas Men's F10 Messi TRX FG Soccer Cleat,Baseball & Softball,56330.61164488,939,303,59.99000168,8213.070031392,14.58,B,0,🟡 Standard Mid-Range,5.0,1.0,🟢 Healthy
+Titleist Pro V1x High Numbers Personalized Go,Electronics,47206.92146286,908,305,51.99000168,6671.089964594,14.13,C,0,🟡 Standard Mid-Range,5.0,1.0,🟢 Healthy
+Under Armour Women's Micro G Skulpt Running S,Boxing & MMA,46559.591034339996,847,286,54.97000122,4469.770004019,9.6,C,0,🟡 Standard Mid-Range,5.0,1.0,🟢 Healthy
+Nike Men's Comfort 2 Slide,Tennis & Racquet,44585.09062432,991,327,44.99000168,5747.979996385,12.89,C,0,🟡 Standard Mid-Range,5.0,1.0,🟡 Overstock Risk
+Titleist Pro V1 High Numbers Personalized Gol,Electronics,44243.491382600005,851,291,51.99000168,6093.149948176,13.77,C,0,🟡 Standard Mid-Range,5.0,1.0,🟢 Healthy
+Men's gala suit,Men's Clothing,43856.8012688,208,208,210.8500061,2006.039969416,4.57,C,0,🟡 Standard Mid-Range,23.0,11.0,🟢 Healthy
+Adult dog supplies,Pet Supplies,41524.80075276,492,492,84.40000153,3589.259958614,8.64,C,0,🟡 Standard Mid-Range,26.0,7.0,🟢 Healthy
+Titleist Pro V1x Golf Balls,Electronics,41415.37052844,863,291,47.99000168,3699.609974452,8.93,C,0,🟡 Standard Mid-Range,5.0,1.0,🟢 Healthy
+Titleist Pro V1x High Numbers Golf Balls,Electronics,38392.00052236,800,264,47.99000168,4592.280023798,11.96,C,0,🟡 Standard Mid-Range,4.0,1.0,🟡 Overstock Risk
+Under Armour Men's Compression EV SL Slide,Electronics,36576.87057466,813,279,44.99000168,3745.3400192560002,10.24,C,0,🟡 Standard Mid-Range,4.0,1.0,🟢 Healthy
+TYR Boys' Team Digi Jammer,Girls' Apparel,35191.2006334,880,298,39.99000168,3658.979987517,10.4,C,0,🟡 Standard Mid-Range,5.0,1.0,🟢 Healthy
+Clicgear Rovic Cooler Bag,Golf Gloves,34671.33045858,867,284,39.99000168,2962.95996846,8.55,C,0,🟡 Standard Mid-Range,5.0,1.0,🟢 Healthy
+Fighting video games,Video Games,33310.5,838,838,39.75,2717.519996736,8.16,C,0,🟡 Standard Mid-Range,77.0,28.0,🟢 Healthy
+SOLE E35 Elliptical,Strength Training,29999.84985,15,15,1999.9899899999998,-965.11996816,-3.22,C,0,🟡 Standard Mid-Range,1.0,0.0,🟡 Overstock Risk
+ENO Atlas Hammock Straps,Hunting & Shooting,29930.019742160002,998,321,29.989999769999997,2139.579985686,7.15,C,0,🟡 Standard Mid-Range,5.0,1.0,🟢 Healthy
+Bridgestone e6 Straight Distance NFL Carolina,Electronics,29686.71978552,928,308,31.98999977,3188.770000265,10.74,C,0,🟡 Standard Mid-Range,5.0,1.0,🟢 Healthy
+Under Armour Hustle Storm Medium Duffle Bag,Fitness Accessories,29601.54064158,846,297,34.99000168,4067.610021172,13.74,C,0,🟡 Standard Mid-Range,5.0,1.0,🟢 Healthy
+Under Armour Women's Ignite Slide,Electronics,29398.80977828,919,306,31.98999977,4030.3799946999998,13.71,C,0,🟡 Standard Mid-Range,6.0,2.0,🟢 Healthy
+Bridgestone e6 Straight Distance NFL San Dieg,Electronics,28982.93982142,906,309,31.98999977,2019.829987259,6.97,C,0,🟡 Standard Mid-Range,5.0,1.0,🟡 Overstock Risk
+Columbia Men's PFG Anchor Tough T-Shirt,Shop By Sport,27840.0,928,304,30.0,2454.800032293,8.82,C,0,🟡 Standard Mid-Range,5.0,1.0,🟢 Healthy
+adidas Kids' F5 Messi FG Soccer Cleat,Baseball & Softball,27327.19054016,781,262,34.99000168,2906.330036917,10.64,C,0,🟡 Standard Mid-Range,4.0,1.0,🟢 Healthy
+Nike Women's Tempo Shorts,Cardio Equipment,27210.0,907,318,30.0,3095.279981277,11.38,C,0,🟡 Standard Mid-Range,5.0,1.0,🟢 Healthy
+Nike Men's Deutschland Weltmeister Winners Bl,Girls' Apparel,27210.0,907,297,30.0,2666.470001124,9.8,C,0,🟡 Standard Mid-Range,5.0,1.0,🟢 Healthy
+Under Armour Women's Ignite PIP VI Slide,Electronics,27127.519792220002,848,285,31.989999770000004,2057.210005626,7.58,C,0,🟡 Standard Mid-Range,5.0,1.0,🟢 Healthy
+Bridgestone e6 Straight Distance NFL Tennesse,Electronics,25751.94975595,805,256,31.98999977,2361.749972533,9.17,C,0,🟡 Standard Mid-Range,4.0,1.0,🟢 Healthy
+Team Golf St. Louis Cardinals Putter Grip,Accessories,23940.41977515,958,313,24.98999977,2815.12000595,11.76,C,0,🟡 Standard Mid-Range,5.0,1.0,🟢 Healthy
+Team Golf Tennessee Volunteers Putter Grip,Accessories,22865.849746840002,915,300,24.98999977,2375.050012137,10.39,C,0,🟡 Standard Mid-Range,5.0,1.0,🟢 Healthy
+LIJA Women's Mid-Length Panel Golf Shorts,Golf Shoes,22700.0,227,73,100.0,2984.71003021,13.15,C,0,🟡 Standard Mid-Range,6.0,2.0,🟢 Healthy
+Team Golf Texas Longhorns Putter Grip,Accessories,22366.049832380002,895,298,24.98999977,3079.310017339,13.77,C,0,🟡 Standard Mid-Range,5.0,1.0,🟡 Overstock Risk
+Under Armour Kids' Mercenary Slide,Electronics,22252.04978358,795,251,27.98999977,2431.970026988,10.93,C,0,🟡 Standard Mid-Range,4.0,1.0,🟢 Healthy
+Team Golf Pittsburgh Steelers Putter Grip,Accessories,22166.12984186,887,293,24.98999977,3039.529991171,13.71,C,0,🟡 Standard Mid-Range,5.0,1.0,🟢 Healthy
+Team Golf San Francisco Giants Putter Grip,Accessories,21766.2898108,871,292,24.98999977,2785.93001945,12.8,C,0,🟡 Standard Mid-Range,5.0,1.0,🟢 Healthy
+adidas Men's Germany Black Crest Away Tee,Girls' Apparel,21475.0,859,289,25.0,2833.720000746,13.2,C,0,🟡 Standard Mid-Range,5.0,1.0,🟢 Healthy
+Bag Boy Beverage Holder,Golf Gloves,21116.549776390002,845,278,24.98999977,3173.780008029,15.03,C,0,🟡 Standard Mid-Range,5.0,1.0,🟢 Healthy
+Under Armour Men's Tech II T-Shirt,Lacrosse,20866.649801890002,835,279,24.98999977,2387.41000571,11.44,C,0,🟡 Standard Mid-Range,4.0,1.0,🟢 Healthy
+Merrell Women's Grassbow Sport Hiking Shoe,Men's Golf Clubs,20697.92999222,207,70,99.98999786,1818.6499727140001,8.79,C,0,🟡 Standard Mid-Range,6.0,2.0,🟢 Healthy
+Nike Men's Free TR 5.0 TB Training Shoe,As Seen on  TV!,20597.93996418,206,68,99.98999786,714.429979709,3.47,C,0,🟡 Standard Mid-Range,6.0,2.0,🟢 Healthy
+Team Golf New England Patriots Putter Grip,Accessories,20566.76981798,823,281,24.98999977,2548.580027902,12.39,C,0,🟡 Standard Mid-Range,4.0,1.0,🟢 Healthy
+Glove It Women's Mod Oval 3-Zip Carry All Gol,Trade-In,20450.69974701,930,294,21.98999977,2257.820003261,11.04,C,0,🟡 Standard Mid-Range,5.0,1.0,🟢 Healthy
+Nike Women's Legend V-Neck T-Shirt,Hockey,20025.0,801,278,25.0,2772.659994599,13.85,C,0,🟡 Standard Mid-Range,4.0,1.0,🟢 Healthy
+Nike Women's Free 5.0 TR FIT PRT 4 Training S,Boxing & MMA,19567.940017240002,206,70,94.98999786,1564.749997683,8.0,C,0,🟡 Standard Mid-Range,6.0,2.0,🟢 Healthy
+Nike Dri-FIT Crew Sock 6 Pack,Hockey,19426.0,883,307,22.0,2145.490002249,11.04,C,0,🟡 Standard Mid-Range,5.0,1.0,🟢 Healthy
+TaylorMade White Smoke IN-12 Putter,Women's Golf Clubs,19298.06989294,193,63,99.98999786,2540.399962963,13.16,C,0,🟡 Standard Mid-Range,6.0,2.0,🟢 Healthy
+Garmin Approach S3 Golf GPS Watch,Trade-In,19249.2304235,77,75,249.99000550000002,2432.329985971,12.64,C,0,🟡 Standard Mid-Range,2.0,1.0,🟢 Healthy
+Brooks Women's Ghost 6 Running Shoe,Boxing & MMA,19077.88003532,212,66,89.98999786,2606.850004549,13.66,C,0,🟡 Standard Mid-Range,6.0,2.0,🟢 Healthy
+Glove It Women's Imperial Golf Glove,Golf Balls,18810.58979375,941,303,19.98999977,2122.95000702,11.29,C,0,🟡 Standard Mid-Range,5.0,1.0,🟢 Healthy
+Fitbit The One Wireless Activity & Sleep Trac,Kids' Golf Clubs,18690.64982615,187,62,99.94999695,2088.01993995,11.17,C,0,🟡 Standard Mid-Range,6.0,2.0,🟢 Healthy
+Nike Kids' Grade School KD VI Basketball Shoe,Lacrosse,18598.1399916,186,62,99.98999786,1976.8799784829998,10.63,C,0,🟡 Standard Mid-Range,6.0,2.0,🟢 Healthy
+Elevation Training Mask 2.0,Soccer,18477.6899717,231,74,79.98999786,3299.569979985,17.86,C,0,🟡 Standard Mid-Range,6.0,2.0,🟢 Healthy
+The North Face Women's Recon Backpack,Hunting & Shooting,17919.0,181,57,99.0,2803.799964267,15.65,C,0,🟡 Standard Mid-Range,6.0,2.0,🟢 Healthy
+Top Flite Women's 2014 XL Hybrid,Golf Apparel,17731.12981181,887,303,19.98999977,1830.399996078,10.32,C,0,🟡 Standard Mid-Range,5.0,1.0,🟡 Overstock Risk
+Polar FT4 Heart Rate Monitor,Kids' Golf Clubs,17638.04005408,196,60,89.98999786,3476.849971695,19.71,C,0,🟡 Standard Mid-Range,6.0,2.0,🟢 Healthy
+Bag Boy M330 Push Cart,Golf Gloves,16637.919929480002,208,69,79.98999786,2969.1100420919997,17.85,C,0,🟡 Standard Mid-Range,6.0,2.0,🟢 Healthy
+Glove It Women's Mod Oval Golf Glove,Golf Balls,16031.97982176,802,275,19.98999977,2406.570003471,15.01,C,0,🟡 Standard Mid-Range,4.0,1.0,🟢 Healthy
+Hirzl Women's Soffft Flex Golf Glove,Golf Balls,15993.10980566,889,295,17.98999977,1444.250001406,9.03,C,0,🟡 Standard Mid-Range,5.0,1.0,🟢 Healthy
+LIJA Women's Argyle Golf Polo,Golf Shoes,15600.0,195,65,80.0,1512.430022276,9.7,C,0,🟡 Standard Mid-Range,6.0,2.0,🟢 Healthy
+Glove It Imperial Golf Towel,Trade-In,14870.69978864,930,302,15.98999977,1662.019999463,11.18,C,0,🟡 Standard Mid-Range,5.0,1.0,🟢 Healthy
+Glove It Urban Brick Golf Towel,Trade-In,14151.14979326,885,298,15.98999977,1563.199996233,11.05,C,0,🟡 Standard Mid-Range,5.0,1.0,🟢 Healthy
+Garmin Forerunner 910XT GPS Watch,Kids' Golf Clubs,13999.649657,35,35,399.9899902,391.12998962999995,2.79,C,0,🟡 Standard Mid-Range,4.0,0.0,🟡 Overstock Risk
+Pelican Maverick 100X Kayak,Water Sports,13999.599608,40,40,349.9899902,1070.5900172240001,7.65,C,0,🟡 Standard Mid-Range,5.0,0.0,🟡 Overstock Risk
+Cleveland Golf Collegiate My Custom Wedge 588,Women's Golf Clubs,13649.3503575,65,65,209.9900055,955.099941796,7.0,C,0,🟡 Standard Mid-Range,2.0,1.0,🟢 Healthy
+Titleist Small Wheeled Travel Cover,Golf Gloves,13499.460297,54,54,249.9900055,1011.650053917,7.49,C,0,🟡 Standard Mid-Range,1.0,0.0,🟢 Healthy
+Mio ALPHA Heart Rate Monitor/Sport Watch,Kids' Golf Clubs,13333.0,67,67,199.0,1241.66997336,9.31,C,0,🟡 Standard Mid-Range,2.0,1.0,🟢 Healthy
+Hirzl Women's Hybrid Golf Glove,Golf Balls,13311.11981353,888,310,14.98999977,1193.2400056870001,8.96,C,0,🟡 Standard Mid-Range,5.0,1.0,🟢 Healthy
+Hirzl Men's Hybrid Golf Glove,Golf Balls,12951.35980753,864,282,14.98999977,1175.660006335,9.08,C,0,🟡 Standard Mid-Range,5.0,1.0,🟢 Healthy
+GoPro HERO3+ Black Edition Camera,Strength Training,12799.6796864,32,32,399.9899902,245.63005111699988,1.92,C,0,🟡 Standard Mid-Range,4.0,0.0,🟡 Overstock Risk
+Nike Men's Kobe IX Elite Low Basketball Shoe,Shop By Sport,12599.3703465,63,62,199.9900055,1080.649983628,8.58,C,0,🟡 Standard Mid-Range,2.0,1.0,🟢 Healthy
+Sports Books ,Books ,12587.3999676,405,405,31.079999920000002,883.010007794,7.02,C,0,🟡 Standard Mid-Range,39.0,15.0,🟢 Healthy
+Baby sweater,Baby ,12229.56037881,207,207,59.08000183,1525.02999227,12.47,C,0,🟡 Standard Mid-Range,15.0,3.0,🟡 Overstock Risk
+Yakima DoubleDown Ace Hitch Mount 4-Bike Rack,Strength Training,12096.0,64,64,189.0,1051.80000757,8.7,C,0,🟡 Standard Mid-Range,2.0,1.0,🟢 Healthy
+GolfBuddy VT3 GPS Watch,Kids' Golf Clubs,11799.4103245,59,59,199.99000550000002,569.020010112,4.82,C,0,🟡 Standard Mid-Range,2.0,1.0,🟢 Healthy
+TaylorMade 2014 Purelite Stand Bag,Golf Gloves,11699.3503575,65,65,179.9900055,730.180010745,6.24,C,0,🟡 Standard Mid-Range,2.0,1.0,🟢 Healthy
+MDGolf Pittsburgh Penguins Putter,Women's Golf Clubs,11598.549881160001,145,53,79.98999786,1533.140024694,13.22,C,0,🟡 Standard Mid-Range,5.0,2.0,🟢 Healthy
+Total Gym 1400,Cleats,10799.639647200001,36,35,299.9899902,808.62000838,7.49,C,0,🟡 Standard Mid-Range,4.0,0.0,🟡 Overstock Risk
+Garmin Approach S4 Golf GPS Watch,Kids' Golf Clubs,10799.639647200001,36,34,299.9899902,1208.9000123990002,11.19,C,0,🟡 Standard Mid-Range,4.0,0.0,🟡 Overstock Risk
+adidas Brazuca 2014 Official Match Ball,Baseball & Softball,10399.3503575,65,65,159.9900055,1642.729999124,15.8,C,0,🟡 Standard Mid-Range,1.0,0.0,🟢 Healthy
+Ogio Race Golf Shoes,Golf Bags & Carts,10369.3903355,61,61,169.9900055,1810.069992479,17.46,C,0,🟡 Standard Mid-Range,2.0,1.0,🟢 Healthy
+Titleist Club Glove Travel Cover,Golf Gloves,10199.6596668,34,34,299.9899902,1312.269990485,12.87,C,0,🟡 Standard Mid-Range,4.0,0.0,🟡 Overstock Risk
+SOLE E25 Elliptical,Basketball,9999.899902,10,10,999.9899902,-169.55999710000015,-1.7,C,0,🟡 Standard Mid-Range,1.0,0.0,🟢 Healthy
+Merrell Women's Siren Mid Waterproof Hiking B,Men's Golf Clubs,9449.300385,70,69,134.9900055,1237.850002093,13.1,C,0,🟡 Standard Mid-Range,2.0,1.0,🟢 Healthy
+Merrell Men's All Out Flash Trail Running Sho,Men's Golf Clubs,9349.149821500001,85,85,109.9899979,1431.78001159,15.31,C,0,🟡 Standard Mid-Range,3.0,1.0,🟢 Healthy
+insta-bed Neverflat Air Mattress,Hunting & Shooting,8999.40033,60,59,149.9900055,1036.619995346,11.52,C,0,🟡 Standard Mid-Range,2.0,1.0,🟢 Healthy
+Stiga Master Series ST3100 Competition Indoor,Hockey,8909.7297354,27,25,329.9899902,479.28001602999996,5.38,C,0,🟡 Standard Mid-Range,3.0,0.0,🟡 Overstock Risk
+Clicgear 8.0 Shoe Brush,Golf Gloves,8871.119937156,888,284,9.989999771,815.54000439,9.19,C,0,🟡 Standard Mid-Range,5.0,1.0,🟢 Healthy
+TaylorMade Women's RBZ SL Rescue,Golf Apparel,8839.320373999999,68,68,129.9900055,1295.299980905,14.65,C,0,🟡 Standard Mid-Range,2.0,1.0,🟢 Healthy
+Diamondback Boys' Insight 24 Performance Hybr,Basketball,8699.709715800002,29,28,299.9899902000001,1730.8099975,19.9,C,0,🟡 Standard Mid-Range,3.0,0.0,🟡 Overstock Risk
+Diamondback Girls' Clarity 24 Hybrid Bike 201,Basketball,8399.7197256,28,27,299.9899902,284.42000305399995,3.39,C,0,🟡 Standard Mid-Range,3.0,0.0,🟡 Overstock Risk
+Cleveland Golf Women's 588 RTX CB Satin Chrom,Golf Apparel,8399.299853,70,70,119.9899979,370.610005914,4.41,C,0,🟡 Standard Mid-Range,2.0,1.0,🟢 Healthy
+LIJA Women's Button Golf Dress,Golf Shoes,8208.0,76,76,108.0,1156.600008518,14.09,C,0,🟡 Standard Mid-Range,2.0,1.0,🟢 Healthy
+Nike Men's Fingertrap Max Training Shoe,Soccer,7999.3598656,64,63,124.9899979,602.3799734620001,7.53,C,0,🟡 Standard Mid-Range,2.0,1.0,🟢 Healthy
+Merrell Women's Grassbow Sport Waterproof Hik,Men's Golf Clubs,7539.420319,58,58,129.9900055,1029.709990869,13.66,C,0,🟡 Standard Mid-Range,2.0,1.0,🟢 Healthy
+Bushnell Pro X7 Jolt Slope Rangefinder,Kids' Golf Clubs,6599.8898922,11,8,599.9899902,-255.9500027199999,-3.88,C,0,🟡 Standard Mid-Range,1.0,0.0,🟢 Healthy
+Toys ,Toys,6104.65997884,529,529,11.53999996,900.710000356,14.75,C,0,🟡 Standard Mid-Range,33.0,2.0,🟡 Overstock Risk
+Bowflex SelectTech 1090 Dumbbells,Fitness Accessories,5999.899901999999,10,10,599.9899902,1190.7799950200001,19.85,C,0,🟡 Standard Mid-Range,1.0,0.0,🟢 Healthy
+Polar Loop Activity Tracker,Kids' Golf Clubs,5937.2998326,54,53,109.94999689999999,326.200001112,5.49,C,0,🟡 Standard Mid-Range,1.0,0.0,🟢 Healthy
+CDs of rock,CDs ,3059.5899891599997,271,271,11.28999996,383.849999637,12.55,C,0,🟡 Standard Mid-Range,16.0,0.0,🟡 Overstock Risk

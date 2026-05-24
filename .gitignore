@@ -1,0 +1,19 @@
+# Power BI files (too large for GitHub)
+*.pbix
+*.pbit
+
+# Python/Jupyter files
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Virtual environments
+venv/
+.venv/
+env/
